@@ -1,0 +1,260 @@
+{
+  "hero": [
+    "Victor Patrick Ekpenyong",
+    "Full-Stack Developer · ERP Architect · AI Engineer",
+    "CEO, Veeracle Enterprises · Abuja, Nigeria · Open to remote work",
+    "I build web platforms, ERP systems, and AI-powered tools that work reliably in production."
+  ],
+  "heroLinks": [
+    [
+      "Request a Schoolar demo",
+      "https://wa.me/2349075306515?text=Hi%20Victor%2C%20I%27d%20like%20to%20request%20a%20Schoolar%20demo."
+    ],
+    [
+      "View GitHub",
+      "https://github.com/viracle07"
+    ]
+  ],
+  "about": [
+    "I'm a Full-Stack Developer and AI Engineer based in Abuja, Nigeria, and CEO of Veeracle Enterprises. I design and ship responsive websites, e-commerce platforms, custom ERP systems, and AI-driven applications in JavaScript and Python.",
+    "I own the full lifecycle: requirements and UI development, backend and API integration, testing, and deployment.",
+    "My earlier career in credit risk trained me to verify before I trust. I apply the same discipline to software: I test critical workflows end to end, and I review AI outputs for accuracy before they reach users."
+  ],
+  "services": [
+    [
+      "Website Development",
+      "Responsive business sites, landing pages, portfolios, and CMS-powered websites"
+    ],
+    [
+      "Full-Stack Web Applications",
+      "Custom portals, dashboards, and web apps with authentication, APIs, and role-based access control"
+    ],
+    [
+      "ERP Systems",
+      "A unified platform for records, projects, finance, procurement, and reporting"
+    ],
+    [
+      "E-commerce & Payments",
+      "Product catalogues, order flows, checkout, Paystack integration, and server-side payment verification"
+    ],
+    [
+      "AI Integration & Automation",
+      "AI-powered features and workflows that cut repetitive work and connect the tools your team already uses"
+    ],
+    [
+      "Maintenance & Support",
+      "Bug fixes, mobile UX improvements, and post-launch updates"
+    ]
+  ],
+  "products": [
+    {
+      "name": "Schoolar: School Management System",
+      "description": "An end-to-end platform covering admissions, student records, academic results, promotions and graduation, and communication between administrators, teachers, and parents. Each school gets its own customised deployment. Paystack integration gates access to results and transcripts behind payment.",
+      "links": [
+        [
+          "Request a Schoolar demo",
+          "https://wa.me/2349075306515?text=Hi%20Victor%2C%20I%27d%20like%20to%20request%20a%20Schoolar%20demo."
+        ]
+      ]
+    },
+    {
+      "name": "Veebonacci: AI-Powered Market Research",
+      "description": "An AI research assistant for forex and crypto traders, built to turn market data into actionable insight.",
+      "links": [
+        [
+          "Explore Veebonacci",
+          "https://veebonacci.vercel.app/"
+        ]
+      ]
+    },
+    {
+      "name": "Info Reminder",
+      "description": "A lightweight web app for creating and tracking reminders.",
+      "links": [
+        [
+          "Explore Info Reminder",
+          "https://inforeminder.vercel.app/"
+        ]
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Loreshi FoodHub",
+      "description": "E-commerce platform for a food brand, with product catalogue and online ordering.",
+      "links": [
+        [
+          "Live site",
+          "https://loreshifoodhub.vercel.app/"
+        ],
+        [
+          "Source",
+          "https://github.com/viracle07/loreshifoodhub"
+        ]
+      ]
+    },
+    {
+      "name": "Todah Foods",
+      "description": "Food Ordering Website: A mobile-first website for an Abuja food vendor. Customers browse the menu, check prices, read reviews, and start an order directly on WhatsApp.",
+      "links": [
+        [
+          "Live site",
+          "https://todahfoods.vercel.app/"
+        ]
+      ]
+    },
+    {
+      "name": "Merlux Painting Services",
+      "description": "A business operations dashboard for tracking projects, income and expenses, procurement, and team assignments. Every transaction is tied to a specific job, which gives clear per-project costing and company-wide financial totals.",
+      "links": [
+        [
+          "Live site",
+          "https://www.merluxpainting.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Veeracle",
+      "description": "Business Services Website: The company website for Veeracle, showcasing its web development, presentation design, and video editing services. Visitors can browse selected projects and get in touch to discuss a brief.",
+      "links": [
+        [
+          "Live site",
+          "https://veeracle.vercel.app/"
+        ]
+      ]
+    },
+    {
+      "name": "Mivim Video Resizer",
+      "description": "Video Editing Utility: A browser-based tool that lets creators adjust video dimensions for different platforms and formats without opening a full video editor.",
+      "links": [
+        [
+          "Live site",
+          "https://mivim-videoresizer.vercel.app/"
+        ],
+        [
+          "Source",
+          "https://github.com/viracle07/mivim-videoresizer"
+        ]
+      ]
+    },
+    {
+      "name": "Pastor Reuben Wilson",
+      "description": "Official Website: A professional personal-brand website.",
+      "links": [
+        [
+          "Live site",
+          "https://www.pastorreubenwilson.com/"
+        ],
+        [
+          "Source",
+          "https://github.com/viracle07/pastor-reuben-wilson"
+        ]
+      ]
+    },
+    {
+      "name": "Loan Deduction Calculator",
+      "description": "A web tool that estimates monthly loan deductions and applies an eligibility rule to the remaining salary. It displays the full calculation next to the result, so every figure can be verified.",
+      "links": [
+        [
+          "Source",
+          "https://github.com/viracle07/loan-deduction-calculator"
+        ]
+      ]
+    }
+  ],
+  "stack": [
+    [
+      "Languages",
+      "JavaScript, Python"
+    ],
+    [
+      "Markup & Styling",
+      "HTML5, CSS3"
+    ],
+    [
+      "Frontend",
+      "React.js, Next.js, Tailwind CSS, Material UI (MUI), React Bits, Framer Motion"
+    ],
+    [
+      "Backend & Integrations",
+      "Node.js, Express.js, Firebase Authentication, Cloud Firestore, Firebase Storage, REST APIs, Paystack"
+    ],
+    [
+      "Applied AI",
+      "OpenAI API, Python pipelines for input preparation and context injection"
+    ],
+    [
+      "AI Tooling",
+      "Jupyter Notebook, Anaconda/conda, spaCy (NLP)"
+    ],
+    [
+      "Currently Exploring",
+      "Embeddings, Retrieval-Augmented Generation (RAG), AI evaluation"
+    ],
+    [
+      "Automation",
+      "n8n, Make, Zapier"
+    ],
+    [
+      "DevOps & Tooling",
+      "Git, GitHub, VS Code, Vercel, Render, Sentry, Codex, Claude Code"
+    ]
+  ],
+  "process": [
+    [
+      "01 · Discover",
+      "I map who will use the product, what they need to accomplish, and what the first release must deliver."
+    ],
+    [
+      "02 · Build & Verify",
+      "I implement the core workflow first, then test it on target devices, with extra attention to critical paths like sign-in, checkout, and data access."
+    ],
+    [
+      "03 · Deploy & Hand Over",
+      "I ship to production and train your team to use and maintain the system."
+    ]
+  ],
+  "contact": [
+    "Planning a website, needing an ERP system, or adding AI to an existing product? Send me a short description of what you want to build. If you have a brief, designs, or a live site, include the link.",
+    "Email: Victorpat0107@gmail.com",
+    "WhatsApp: 0907 530 6515",
+    "Location: Abuja, Nigeria · Available for remote collaboration",
+    "Professional: LinkedIn · GitHub",
+    "Social: TikTok · X · Instagram · Facebook",
+    "© Victor Patrick Ekpenyong"
+  ],
+  "contactLinks": [
+    [
+      "Victorpat0107@gmail.com",
+      "mailto:Victorpat0107@gmail.com"
+    ],
+    [
+      "0907 530 6515",
+      "https://wa.me/2349075306515"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/victor-ekpenyong-72a5412b0"
+    ],
+    [
+      "GitHub",
+      "https://github.com/viracle07"
+    ],
+    [
+      "TikTok",
+      "https://www.tiktok.com/@_victorpat"
+    ],
+    [
+      "X",
+      "https://x.com/Vi_racle"
+    ],
+    [
+      "Instagram",
+      "https://www.instagram.com/victorpat_ekpeyong/"
+    ],
+    [
+      "Facebook",
+      "https://www.facebook.com/victor.ekpenyong.10"
+    ]
+  ]
+}
